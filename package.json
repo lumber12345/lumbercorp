@@ -1,0 +1,34 @@
+{
+  "name": "lumbercorp",
+  "version": "0.2.0",
+  "description": "LumberCorp — mobile-first Torn companion dashboard with API proxy, offline PWA, vault, push scaffold, market, faction, and chain assist upgrades.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "push:keys": "node scripts/generate-vapid.js",
+    "cap:add:android": "npx cap add android",
+    "cap:add:ios": "npx cap add ios",
+    "cap:sync": "npx cap sync",
+    "cap:open:android": "npx cap open android",
+    "cap:open:ios": "npx cap open ios"
+  },
+  "keywords": [
+    "torn",
+    "pwa",
+    "dashboard",
+    "lumbercorp",
+    "capacitor",
+    "web-push"
+  ],
+  "author": "Arena.ai",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/core": "^7.0.0",
+    "web-push": "^3.6.7"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/ios": "^7.0.0"
+  }
+}

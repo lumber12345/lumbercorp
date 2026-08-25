@@ -1,0 +1,20 @@
+{
+  "appId": "ai.arena.lumbercorp",
+  "appName": "LumberCorp",
+  "webDir": "public",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 900,
+      "backgroundColor": "#090a0f",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#090a0f"
+    }
+  }
+}
